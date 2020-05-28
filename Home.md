@@ -42,7 +42,7 @@ We divided our dataset into train and test sets. The train set was used to train
 ### 2.3	Data exploration
 In this step, we performed an Exploratory Data Analysis (EDA). We did this to examine the data we are working with and see if we can observe any noticeable trends from the data which we can take into account when implementing our system. 
 
-![](https://lh3.googleusercontent.com/p53y7qvub40D-1HDCDVI4RAqUH_TJdVjGI7aGZd4ml5N7O6SZ1QhdPajzwAC-lEimxfXq2eZ6UgSdtPTkTkkARWiNkKQ33T88D1OGHfww5J4YUrJgIfpTZZqA1ZhOCKtt61man_2)
+![](https://lh5.googleusercontent.com/B1pSESN6zJr5Dp_DJdFHIk5F20LmCvwI-kSpr6_8UVqu7XmdGuRXhj43bm1MnaN9ENMoavxq8zKouhNE93e_R746HZDhfmHoyYB0dn9T)
 
 Graph 2: Graph showing clusters of articles from both news sources using BERT sentence embeddings as features
 
